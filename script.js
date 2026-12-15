@@ -9,6 +9,24 @@ if (toggle) {
 
 // Navigation highlighting
 document.addEventListener('DOMContentLoaded', function() {
+    // Hero name typing animation
+    const nameEl = document.querySelector('.hero-title .name');
+    if (nameEl && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const fullText = nameEl.textContent.trim();
+        nameEl.textContent = '';
+        let charIndex = 0;
+
+        setTimeout(() => {
+            const typeTimer = setInterval(() => {
+                charIndex += 1;
+                nameEl.textContent = fullText.slice(0, charIndex);
+                if (charIndex >= fullText.length) {
+                    clearInterval(typeTimer);
+                }
+            }, 110);
+        }, 250);
+    }
+
     const navLinks = document.querySelectorAll('.nav-link');
     const sections = document.querySelectorAll('section[id]');
 
@@ -50,6 +68,34 @@ document.addEventListener('DOMContentLoaded', function() {
     
     // Set initial active state
     updateActiveNavLink();
+
+    // Scroll reveal animations for page sections & cards
+    const revealTargets = document.querySelectorAll(
+        '.section-header, .about-text > p, .about-text > h3, .education-list li, .achievement-card, .work-item, .project-item, .cert-row-card, .contact-content'
+    );
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (!prefersReducedMotion && 'IntersectionObserver' in window && revealTargets.length > 0) {
+        revealTargets.forEach((el) => el.classList.add('reveal-on-scroll'));
+
+        const observer = new IntersectionObserver(
+            (entries) => {
+                let batchIndex = 0;
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        const delay = Math.min(batchIndex * 55, 220);
+                        entry.target.style.animationDelay = `${delay}ms`;
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                        batchIndex += 1;
+                    }
+                });
+            },
+            { threshold: 0.1, rootMargin: '0px 0px -30px 0px' }
+        );
+
+        revealTargets.forEach((el) => observer.observe(el));
+    }
 
     // Certificate Lightbox
     const certElements = document.querySelectorAll('.achievement-card, .work-cert-wrapper');
