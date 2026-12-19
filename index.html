@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pattaradanai Thanomsittikul</title>
+    <title>I'm POOKAN</title>
     <meta name="description" content="Personal portfolio of Pattaradanai Thanomsittikul, Computer Engineering student at Chulalongkorn University specializing in AI and Machine Learning">
-    <!-- <link rel="icon" href="images/icon.png" type="image/x-icon"> -->
+    <link rel="icon" href="images/icon.png" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
@@ -165,28 +165,41 @@
                                     <h3>Bangkok Bank</h3>
                                     <span class="work-time-range">May 2026 – Nov 2026</span>
                                 </div>
-                                <div class="work-cert-wrapper" data-cert="images/cert/BBL-Intern.png" data-title="Bangkok Bank – Internship Certificate">
-                                    <span class="work-cert-badge" role="button" tabindex="0" aria-label="View Bangkok Bank Certificate">Certificate</span>
-                                    <div class="work-cert-preview" role="tooltip">
-                                        <div class="work-cert-preview-img-box">
-                                            <img src="images/cert/BBL-Intern.png" alt="Bangkok Bank Certificate Preview" loading="lazy">
+                                <div class="work-cert-group">
+                                    <div class="work-cert-wrapper" data-cert="images/cert/BBL-Intern.png" data-title="Bangkok Bank – Internship Certificate (May–Jul 2026)">
+                                        <span class="work-cert-badge" role="button" tabindex="0" aria-label="View Bangkok Bank Certificate 1">Cert 1</span>
+                                        <div class="work-cert-preview" role="tooltip">
+                                            <div class="work-cert-preview-img-box">
+                                                <img src="images/cert/BBL-Intern.png" alt="Bangkok Bank Certificate 1 Preview" loading="lazy">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="work-cert-wrapper" data-cert="images/cert/BBL-Intern-2.png" data-title="Bangkok Bank – Internship Certificate (Aug–Nov 2026)">
+                                        <span class="work-cert-badge" role="button" tabindex="0" aria-label="View Bangkok Bank Certificate 2">Cert 2</span>
+                                        <div class="work-cert-preview" role="tooltip">
+                                            <div class="work-cert-preview-img-box">
+                                                <img src="images/cert/BBL-Intern-2.png" alt="Bangkok Bank Certificate 2 Preview" loading="lazy">
+                                            </div>
                                         </div>
                                     </div>
                                 </div>
                             </div>
                             <p class="work-role">Data Engineer Intern</p>
                             <ul class="work-topics">
-                                <li><strong>ThreatMetrix Pipeline:</strong> Automated ingestion to BigQuery via Playwright.</li>
-                                <li><strong>Cloud Functions (DCS):</strong> Event-driven transaction data enrichment.</li>
-                                <li><strong>Fraud Review Portal:</strong> Full-stack case investigation app (React & FastAPI).</li>
+                                <li><strong>ThreatMetrix Pipeline:</strong> Automated ingestion via Playwright, Parquet conversion, GCS/BigQuery loading, and deduplicated SQL workflows.</li>
+                                <li><strong>AppsFlyer ETL Pipeline:</strong> Scheduled extraction of 10 report types across 3 app IDs (30 combinations/cycle) with resumable manifests and session recovery.</li>
+                                <li><strong>Monitoring &amp; QA:</strong> Read-only GCS/BigQuery reconciliation checks with dry-run scan budgets for completeness, duplicates, and schema consistency.</li>
+                                <li><strong>Fraud Investigation &amp; DCS:</strong> Event-driven Cloud Functions and a review portal (FastAPI &amp; React) enriching ThreatMetrix, Firebase, and New Relic data.</li>
                             </ul>
                             <div class="work-tags">
                                 <span class="tag tag-blue">Data Engineering</span>
                                 <span class="tag tag-red">GCP / BigQuery</span>
                                 <span class="tag tag-green">Cloud Functions</span>
                                 <span class="tag tag-orange">Playwright</span>
+                                <span class="tag tag-purple">Parquet</span>
                                 <span class="tag tag-purple">FastAPI</span>
                                 <span class="tag tag-blue">React</span>
+                                <span class="tag tag-green">Data Quality</span>
                                 <span class="tag tag-orange">Fraud Analytics</span>
                             </div>
                         </div>
@@ -205,15 +218,16 @@
                             </div>
                             <p class="work-role">Artificial Intelligence Engineer (Part-time)</p>
                             <ul class="work-topics">
-                                <li><strong>Stock Selection Agent:</strong> Bedrock AI agent with AWS Lambda tool execution.</li>
-                                <li><strong>Multi-Agent Benchmarking:</strong> Evaluated CrewAI, LangChain, and LangGraph on EC2.</li>
+                                <li><strong>AI Investment Consultant Chatbot:</strong> AWS-native prototype using Bedrock Agents, Lambda tools, AWS CDK, and news retrieval for stock and portfolio insights.</li>
+                                <li><strong>Multi-Agent Stock Analysis Bot:</strong> Built and compared LangChain, LangGraph, and DSPy variants with FAISS document RAG and DuckDB structured queries on EC2.</li>
                             </ul>
                             <div class="work-tags">
                                 <span class="tag tag-red">AWS Bedrock</span>
                                 <span class="tag tag-blue">AWS Lambda</span>
+                                <span class="tag tag-orange">AWS CDK</span>
                                 <span class="tag tag-green">LangGraph</span>
-                                <span class="tag tag-orange">CrewAI</span>
-                                <span class="tag tag-blue">Langfuse</span>
+                                <span class="tag tag-blue">DSPy</span>
+                                <span class="tag tag-purple">FAISS</span>
                                 <span class="tag tag-purple">Agentic AI</span>
                             </div>
                         </div>
@@ -232,15 +246,16 @@
                             </div>
                             <p class="work-role">Quantitative Trainee Intern</p>
                             <ul class="work-topics">
-                                <li><strong>Financial Data Pipeline:</strong> Real-time news & market price feed ingestion.</li>
-                                <li><strong>Sentiment & Signals:</strong> Trading signal generation using FinBERT and LLMs.</li>
+                                <li><strong>Market Data &amp; News Pipeline:</strong> Multi-source ingestion (Yahoo Finance, NewsAPI, Alpha Vantage, Polygon.io) with deduplication stored in MongoDB.</li>
+                                <li><strong>Sentiment &amp; Quantitative Analytics:</strong> LLM news sentiment scoring, FinBERT backtesting, technical indicators (RSI, MACD, Bollinger Bands), and Streamlit dashboards.</li>
                             </ul>
                             <div class="work-tags">
                                 <span class="tag tag-red">Data Pipeline</span>
                                 <span class="tag tag-blue">FinBERT</span>
                                 <span class="tag tag-purple">LLM</span>
+                                <span class="tag tag-green">MongoDB</span>
                                 <span class="tag tag-green">Quantitative Analysis</span>
-                                <span class="tag tag-orange">Trading Signals</span>
+                                <span class="tag tag-orange">Streamlit</span>
                             </div>
                         </div>
                     </div>
@@ -258,16 +273,16 @@
                             </div>
                             <p class="work-role">RPA Developer Intern</p>
                             <ul class="work-topics">
-                                <li><strong>Workflow Automation:</strong> Operational RPA workflows using VBA & Excel Macros.</li>
-                                <li><strong>Data Processing:</strong> Streamlined routine data handling to eliminate manual errors.</li>
+                                <li><strong>Provider Contact Consolidation:</strong> Excel VBA automation combining multiple source files into a structured centralized dataset.</li>
+                                <li><strong>VAT Data Quality Validation:</strong> Automated incoming VAT verification workflows to reduce manual checking and improve downstream consistency.</li>
                             </ul>
                             <div class="work-tags">
                                 <span class="tag tag-orange">RPA</span>
-                                <span class="tag tag-blue">Data Management</span>
-                                <span class="tag tag-green">Analytics</span>
-                                <span class="tag tag-purple">Excel</span>
-                                <span class="tag tag-blue">Automation</span>
                                 <span class="tag tag-blue">VBA</span>
+                                <span class="tag tag-purple">Excel</span>
+                                <span class="tag tag-green">Data Quality</span>
+                                <span class="tag tag-blue">Data Validation</span>
+                                <span class="tag tag-blue">Automation</span>
                             </div>
                         </div>
                     </div>
@@ -501,6 +516,181 @@
                                     <i class="fab fa-github"></i>
                                     GitHub
                                 </a>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-item">
+                        <div class="project-content">
+                            <h3>ShokzLink Music Manager</h3>
+                            <p class="project-description">Local full-stack web app for managing MP3 libraries and safe USB transfers to Shokz headphones. Integrates YouTube Music discovery via Google OAuth, asynchronous yt-dlp/FFmpeg downloads, and macOS diskutil device detection.</p>
+                            <div class="project-footer">
+                                <div class="project-tags">
+                                <span class="tag tag-green">FastAPI</span>
+                                <span class="tag tag-purple">React 19</span>
+                                <span class="tag tag-blue">OAuth 2.0</span>
+                                <span class="tag tag-orange">FFmpeg</span>
+                            </div>
+                                <div class="project-links">
+                                <a href="https://github.com/Takedaxz/shokzlink" class="project-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github"></i>
+                                    GitHub
+                                </a>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-item">
+                        <div class="project-content">
+                            <h3>FinMate AI Portfolio Advisor</h3>
+                            <p class="project-description">AWS-native serverless portfolio advisory prototype combining Amazon Bedrock Agents, Lambda, DynamoDB, S3, and EventBridge. Computes allocation weights, P&amp;L, sector exposure, and beta-weighted risk with automated report generation.</p>
+                            <div class="project-footer">
+                                <div class="project-tags">
+                                <span class="tag tag-red">AWS Bedrock</span>
+                                <span class="tag tag-blue">AWS Lambda</span>
+                                <span class="tag tag-orange">AWS CDK</span>
+                                <span class="tag tag-purple">TypeScript</span>
+                            </div>
+                                <div class="project-links">
+                                <a href="https://github.com/Takedaxz/FinMate" class="project-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github"></i>
+                                    GitHub
+                                </a>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-item">
+                        <div class="project-content">
+                            <h3>SymbioScout Urban Greening Platform</h3>
+                            <p class="project-description">AI-powered urban greening platform with interactive Mapbox satellite maps, rule-based Thai plant recommendations, environmental impact estimation (CO₂, stormwater, biodiversity), and downloadable OpenAI-generated PDF proposals.</p>
+                            <div class="project-footer">
+                                <div class="project-tags">
+                                <span class="tag tag-green">Next.js 15</span>
+                                <span class="tag tag-blue">Mapbox</span>
+                                <span class="tag tag-purple">OpenAI</span>
+                                <span class="tag tag-orange">TypeScript</span>
+                            </div>
+                                <div class="project-links">
+                                <a href="https://github.com/Takedaxz/SymbioScout" class="project-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github"></i>
+                                    GitHub
+                                </a>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-item">
+                        <div class="project-content">
+                            <h3>Stock Market Analytics &amp; AI News Platform</h3>
+                            <p class="project-description">End-to-end equity analytics platform integrating Yahoo Finance, NewsAPI, Alpha Vantage, and Polygon.io into MongoDB. Features similarity-based news deduplication, multi-LLM sentiment scoring, technical indicators, and Streamlit dashboards.</p>
+                            <div class="project-footer">
+                                <div class="project-tags">
+                                <span class="tag tag-blue">Python</span>
+                                <span class="tag tag-green">MongoDB</span>
+                                <span class="tag tag-orange">XGBoost</span>
+                                <span class="tag tag-purple">LLMs</span>
+                            </div>
+                                <div class="project-links">
+                                <a href="https://stock-analysis-theta-inky.vercel.app" class="project-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    Live Demo
+                                </a>
+                                <a href="https://github.com/Takedaxz/Stock-Analysis" class="project-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github"></i>
+                                    GitHub
+                                </a>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-item">
+                        <div class="project-content">
+                            <h3>Campground Booking Backend System</h3>
+                            <p class="project-description">RESTful reservation API with JWT authentication, role-based access control (User/Admin), filtering/pagination, booking duration validation, and API hardening via Helmet, rate limiting, and XSS/NoSQL injection sanitization.</p>
+                            <div class="project-footer">
+                                <div class="project-tags">
+                                <span class="tag tag-green">Node.js</span>
+                                <span class="tag tag-blue">Express</span>
+                                <span class="tag tag-purple">MongoDB</span>
+                                <span class="tag tag-orange">JWT</span>
+                            </div>
+                                <div class="project-links">
+                                <a href="https://github.com/Takedaxz/Campground-BackEnd-System" class="project-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github"></i>
+                                    GitHub
+                                </a>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-item">
+                        <div class="project-content">
+                            <h3>Smart Door IoT Security System</h3>
+                            <p class="project-description">Multi-ESP32 smart door security system featuring keypad access, PIR motion alarms, LINE Notify alerts, ESP32-CAM live MJPEG streaming, and a web dashboard integrated with Blynk Cloud and Firebase Realtime Database.</p>
+                            <div class="project-footer">
+                                <div class="project-tags">
+                                <span class="tag tag-blue">ESP32</span>
+                                <span class="tag tag-orange">C++</span>
+                                <span class="tag tag-green">Firebase</span>
+                                <span class="tag tag-purple">Blynk</span>
+                            </div>
+                                <div class="project-links">
+                                <a href="https://github.com/Takedaxz/Hello-Kitty-CEDT-Embedded_System_Final_Project" class="project-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github"></i>
+                                    GitHub
+                                </a>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-item">
+                        <div class="project-content">
+                            <h3>Deepfake Video Detection</h3>
+                            <p class="project-description">Video-level deepfake classification framework using pretrained EfficientNet-B4 across 15 sampled face frames per video. Compares Mean, Weighted Average, Attention, and Top-K pooling with Grad-CAM explainability.</p>
+                            <div class="project-footer">
+                                <div class="project-tags">
+                                <span class="tag tag-orange">PyTorch</span>
+                                <span class="tag tag-blue">EfficientNet-B4</span>
+                                <span class="tag tag-red">Computer Vision</span>
+                                <span class="tag tag-purple">Grad-CAM</span>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-item">
+                        <div class="project-content">
+                            <h3>Credit Default Prediction (AiHack)</h3>
+                            <p class="project-description">12-month loan default risk modeling pipeline expanding 32K+ records from 69 to 120 engineered features. Tunes LightGBM, XGBoost, CatBoost, and Random Forest with Optuna and 20-fold stratified CV ensembles.</p>
+                            <div class="project-footer">
+                                <div class="project-tags">
+                                <span class="tag tag-orange">XGBoost</span>
+                                <span class="tag tag-green">LightGBM</span>
+                                <span class="tag tag-blue">CatBoost</span>
+                                <span class="tag tag-purple">Optuna</span>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-item">
+                        <div class="project-content">
+                            <h3>Thai Parliamentary Voting PCA (WeVis)</h3>
+                            <p class="project-description">Exploratory analysis of 121K+ Thai parliamentary voting records (2020–2025) using representative-by-vote matrices, StandardScaler, two-component PCA, and interactive Plotly party-centroid visualizations.</p>
+                            <div class="project-footer">
+                                <div class="project-tags">
+                                <span class="tag tag-blue">Pandas</span>
+                                <span class="tag tag-green">Scikit-learn</span>
+                                <span class="tag tag-purple">PCA</span>
+                                <span class="tag tag-orange">Plotly</span>
                             </div>
                             </div>
                         </div>

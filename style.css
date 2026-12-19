@@ -490,6 +490,18 @@ main {
 }
 
 /* Work Certificate Badge & Hover Preview */
+.work-cert-group {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+.work-cert-group .work-cert-wrapper {
+    margin-left: 0;
+}
+
 .work-cert-wrapper {
     position: relative;
     margin-left: auto;
